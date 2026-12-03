@@ -860,17 +860,16 @@
         import { getFirestore, collection, addDoc, onSnapshot, deleteDoc, updateDoc, doc, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
 
         // Globální proměnné prostředí
-        const appId = typeof __app_id !== 'undefined' ? __app_id : 'kacka-andrea-90s-wedding';
-        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
-
-        let db = null;
-        let auth = null;
-        let currentUser = null;
-        let guestsData = []; // Lokální pole hostů synchronizované s Firestore (nebo fallback)
-        let isAdminLoggedIn = false;
-        let currentFilter = 'all';
-        let searchQuery = '';
-        let pendingDeleteId = null;
+        const appId = 'kacka-andrea-90s-wedding';
+        const firebaseConfig = {
+        apiKey: "AIzaSyC0qZEC1ddj1rQzb0Xn-J9rTO0bINKBTs0",
+        authDomain: "svatba-kacka-andrea-e2e80.firebaseapp.com",
+        projectId: "svatba-kacka-andrea-e2e80",
+        storageBucket: "svatba-kacka-andrea-e2e80.firebasestorage.app",
+        messagingSenderId: "352945067062",
+        appId: "1:352945067062:web:4f058e56f26e8a36717497",
+        measurementId: "G-H79Q91CC4D"
+        };
 
         let db = null;
         let auth = null;
