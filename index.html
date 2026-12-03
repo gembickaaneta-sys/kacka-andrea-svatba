@@ -872,6 +872,15 @@
         let searchQuery = '';
         let pendingDeleteId = null;
 
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let guestsData = []; // Lokální pole hostů synchronizované s Firestore (nebo fallback)
+        let isAdminLoggedIn = false;
+        let currentFilter = 'all';
+        let searchQuery = '';
+        let pendingDeleteId = null;
+
         // Pomocná funkce pro zobrazení notifikace místo alert()
         function showToast(message, isError = false) {
             const toast = document.getElementById('toastNotification');
